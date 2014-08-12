@@ -1,6 +1,3 @@
-
-#
-
 ## Create a simple page
 
 In order to be able to display your first page you need to perform differents actions:
@@ -98,5 +95,3 @@ var contactView = new ContactView({model: contact});
 console.log(contactView.render().el);
 //Will display : <p> Mr Robert  Dupont has the following email: robert@dupont.com.</p>
 ```
-
-## View

@@ -1,11 +1,9 @@
 
-## Collection.md (1/3)
-
+## Collection
 - A collection is a group of model.
 - It has methods to iterate, sort
 - It can be use to save a list of data.
 
-## Collection (2/3)
 ```:javascript
 //Dependencies.
 var URL = require('../URL');
@@ -19,7 +17,6 @@ module.exports = Fmk.Models.PaginatedCollection.extend({
 
 ```
 
-## Collection (3/3)
 Collection have been extended in order to :
 
 - Have pagination

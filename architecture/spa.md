@@ -42,4 +42,3 @@ As browser gets faster and faster, it was time to move to JavaScript Application
 - Performance improvement with browser updates (1 time per two weeks for chrome)
 - Asynchronous loading
 - Server technology agnostic (only http)
-[next](https://raw.githubusercontent.com/wiki/KleeGroup/focus/architecture/json.md)

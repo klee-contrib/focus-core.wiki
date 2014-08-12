@@ -31,6 +31,3 @@ The application architecture is a model which has to evolve in order to be able 
 + HTML5 APIs (Cache, JS, CSS3)
 
 ![JS,HTML,CSS](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/ppt/FMK_HTML5/Slide11.png)
-
-[next](https://raw.githubusercontent.com/wiki/KleeGroup/focus/architecture/spa.md)
-

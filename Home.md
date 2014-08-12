@@ -7,11 +7,12 @@ It has other github repositories associated:
 - [focus-generator](http://github.com/KleeGroup/focus-generator), a simple page generator.
 
 ## Installation
-- Installation detailed in the wiki: [here](https://github.com/dtklee/front-end-spa/wiki/Documentation-d'intallation)
+- Installation detailed in the wiki: [here](installation)
 
-## Architecture
-- [Evolution](https://raw.githubusercontent.com/wiki/KleeGroup/focus/architecture/evolution.md)
-- Single Page application: [SPA](https://raw.githubusercontent.com/wiki/KleeGroup/focus/architecture/spa)
+## [Architecture](architecture)
+- [Evolution](evolution)
+- Single Page application: [SPA](spa)
+- [JSON](json)
 
 ## WEB API
 - [Controllers and routes](https://raw.githubusercontent.com/wiki/KleeGroup/focus/server-side/controller.md)

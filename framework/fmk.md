@@ -137,10 +137,8 @@ Example of declaration:
 },
 ```
 
-## Site decription (1/5)
-jfncjdnvcjdnj
 
-## Site description (2/5)
+## Site description
 ```:javascript
 //Function use to build the site description from the 
 var site = function (p) {
@@ -184,8 +182,6 @@ var site = function (p) {
 };
 ```
 
-## Site description (3/5)
-
 ```:javascript
 //Container for the module exports.
 var siteDescription = {};
@@ -223,7 +219,6 @@ var defaultParams = {
 };
 ```
 
-## Site description (4/5)
 
 ```:javascript
 //Exports ther params for initialization.
@@ -243,34 +238,32 @@ siteDescription.value = function (params) {
 module.exports = siteDescription;
 ```
 
-# Practice
+## Practice
 
-## Improve the contact view and test it into a real case
 ![Practice](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/tuto/practice.jpeg)
 
 
-# Tools 
+## Tools 
 
-## Page templae builder (1/2)
+### Page templae builder
 
 - In order to be able to build an application page. You might need sevral files. One View, One Model, One Collection, One Service, Two Templates. 
 - It can be pain to alwaws create the same file structure in order to build your application.
 - That is why we build a tool in order to create "page" template
 - It is based on the same template language as in the application views.
 
-## Page templae builder (2/2)
 ![Template generator](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/pattern/templateGenerator.png)
 
 
-## Chrome Dev tools
+### Chrome Dev tools
 
 Chrome provide us a really great dev tools, you have to get use to them.
 ![Chrome dev tools](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/tuto/dev-tools.png)
 
-## Console
+### Console
 You have to ge use to the fact that the console will be usefull.
 ![Console](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/tuto/console.png)
 
-## JSHINT
+### JSHINT
 Quality tools:
 ![JSHINT](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/tuto/jshint.png)

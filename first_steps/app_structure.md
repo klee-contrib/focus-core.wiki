@@ -1,13 +1,9 @@
-#
-
 ## Application structure
 ![Application](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/tuto/app.jpg)
 
-## Production structure (1/2)
+## Production structure
 
 ![The bundled files](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/tuto/files-bundled.png)
-
-## Production structure (2/2)
 
 In order to be efficient on the browser, we have to seve:
 
