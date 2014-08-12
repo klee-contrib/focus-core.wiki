@@ -1,7 +1,7 @@
-# Welcome to the Focus JavaScript Framework wiki
+Welcome to the **Focus** JavaScript Framework wiki
 
 ## Introduction
-`Focus` is a  JavaScript framework developped by [KleeGroup](http://kleegroup.com).
+**Focus** is a  JavaScript framework developped by [KleeGroup](http://kleegroup.com).
 It has other github repositories associated: 
 - [focus-starter-kit](http://github.com/KleeGroup/focus-starter-kit)
 - [focus-generator](http://github.com/KleeGroup/focus-generator), a simple page generator.
