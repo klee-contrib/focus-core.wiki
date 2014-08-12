@@ -1,6 +1,3 @@
-
-# 
-
 ## Page pattern
 
 - With JavaScript, many possibilities exists  in order to build pages. 
@@ -11,10 +8,12 @@
 
 The objective of the first version of the JavaScript Framework was to be able to build application with the same pattern as before.
 
-- Search pages
-- Result pages (often combine with a search one)
-- List pages (Read, write)
-- Detail pages (Read, write)
+- [Search pages](search)
+- [Result pages](results) (often combine with a search one)
+- [List pages](list) (Read, write)
+- [Detail pages](detail) (Read, write)
+- [Composite](composite)
+- [Extra](extra)
 
 Even if these pages are not so different from the previous one (in the rendering aspect), the way we build the is completely different. The interactions possibilities are completly differents.
 
