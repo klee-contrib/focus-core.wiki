@@ -1,3 +1,1 @@
-## Extra pages: UESL
-
-TODO:
+## Extra pages

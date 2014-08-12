@@ -3,11 +3,11 @@
 
 Consult and edit example.
  
-## KLéPierre Consultation
+###  Consultation
 ![KP_ConsultEdit_Consult](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/pattern/Consult.PNG)
 
-## KléPierre Edition
+### Edition
 ![KP_ConsultEdit_Edit](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/pattern/Edit.PNG)
 
-## KléPierre Edition with errors
+### Edition with errors
 ![KP_EditErrorsConsultEdit](https://raw.githubusercontent.com/wiki/KleeGroup/focus/images/pattern/Edit_Error.PNG)
