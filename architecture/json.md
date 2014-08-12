@@ -21,4 +21,4 @@
 + Light on the network exchanges
 + **JSON** objects are **JavaScript** objects => **Native interpretation** inside **browsers**.
 <br />
-[next](./server-side/controller.md)
+[next](https://raw.githubusercontent.com/wiki/KleeGroup/focus/server-side/controller.md)

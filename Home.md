@@ -10,24 +10,24 @@ It has other github repositories associated:
 - Installation detailed in the wiki: [here](https://github.com/dtklee/front-end-spa/wiki/Documentation-d'intallation)
 
 ## Architecture
-- [Evolution](./architecture/evolution.md)
-- Single Page application: [SPA](./architecture/spa)
+- [Evolution](https://raw.githubusercontent.com/wiki/KleeGroup/focus/architecture/evolution.md)
+- Single Page application: [SPA](https://raw.githubusercontent.com/wiki/KleeGroup/focus/architecture/spa)
 
 ## WEB API
-- [Controllers and routes](./server-side/controller.md)
-- [Services](./server-side/service.md)
+- [Controllers and routes](https://raw.githubusercontent.com/wiki/KleeGroup/focus/server-side/controller.md)
+- [Services](https://raw.githubusercontent.com/wiki/KleeGroup/focus/server-side/service.md)
 
 ## Page patterns
-- [Index](./page_pattern/index.md)
-- [Search](./page_pattern/search.md)
-- [List](./page_pattern/list.md)
-- [Detail](./page_pattern/detail.md)
-- [Composite](./page_pattern/composite.md)
-- [Extra](./page_pattern/extra.md)
+- [Index](https://raw.githubusercontent.com/wiki/KleeGroup/focus/page_pattern/index.md)
+- [Search](https://raw.githubusercontent.com/wiki/KleeGroup/focus/page_pattern/search.md)
+- [List](https://raw.githubusercontent.com/wiki/KleeGroup/focus/page_pattern/list.md)
+- [Detail](https://raw.githubusercontent.com/wiki/KleeGroup/focus/page_pattern/detail.md)
+- [Composite](https://raw.githubusercontent.com/wiki/KleeGroup/focus/page_pattern/composite.md)
+- [Extra](https://raw.githubusercontent.com/wiki/KleeGroup/focus/page_pattern/extra.md)
 
 ## First steps
-- [Application concepts](./first_steps/mvc.md)
-- Understand [application structure](./first_steps/app_structure.md)
+- [Application concepts](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/mvc.md)
+- Understand [application structure](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/app_structure.md)
 - How to write your [first page](https://github.com/dtklee/front-end-spa/wiki/first-page)
 - What does [brunch](http://brunch.io)
 
