@@ -4,7 +4,7 @@
 - It has methods to iterate, sort
 - It can be use to save a list of data.
 
-```:javascript
+```javascript
 //Dependencies.
 var URL = require('../URL');
 var Contact = require('./contact');

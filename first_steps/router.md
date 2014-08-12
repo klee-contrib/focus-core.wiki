@@ -1,14 +1,13 @@
 
-## Router (1/3)
+## Router
 
 + The router is responsible for routing the url on the client side.
 + A route can have parameters
 + A Route can be a regex
 + A Route must have an handler
 
-## Router (2/3)
 
-```:javascript
+```javascript
 //Registering routes
 Router.prototype.routes = {
     '': 'home',
@@ -28,7 +27,6 @@ var loadContact = function(id) {
 
 ```
 
-## Router (3/3)
 The router in the Fmk.js has been modified in order to perform the following actions:
 
 + Right validation (base on the sitemap roles)

@@ -1,13 +1,11 @@
-## Service (1/3)
+## Service
 
 + Service layer is a Klee customization
 + This layer handle all the requests to the server.
 + This layer can also have a 'local' database strategy
 + This layer can decide to add a cache
 
-## Service (2/3)
-
-```:javascript
+```javascript
 var Reference = require('../models/reference');
 var References = require('../models/references');
 var Promisify = require('../models/promisify');
@@ -32,7 +30,6 @@ module.exports = {
   loadAll: loadReferences
 };
 ```
-## Service (3/3)
 
 + The service can add cache on the client side if it is necessary
 + **Input** and **Output** can only be _JSON_
@@ -64,7 +61,7 @@ module.exports = {
 
 ## The code
 
-```:javascript
+```javascript
 var promise = new Promise(function(resolve, reject) {
     //Do something maybe asynchronous or not
     var isOk = treatement();

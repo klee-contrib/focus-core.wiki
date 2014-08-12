@@ -41,7 +41,7 @@ A domain has many attributes:
 
 ### Domain: validation:  Object structure
 The validation has to have the following structure: 
-```:javascript
+```javascript
 {
  'type': 'validationType', /*number, string, date, function, string, regex.*/
  'value': valiationValue, //Optional but when need it is the value of the validator
@@ -55,7 +55,7 @@ This validation takes the following options
 
 - **max**: The maximum value authorize
 - **min**: The minimum value authorize.
-```:javascript
+```javascript
 {"type":"number", "options": {"min": 1, "max": 30}}
 ```
 
@@ -91,7 +91,7 @@ Example of declaration:
 
 ### function
 
-```:javascript
+```javascript
 //Define a function.
 {
   "type":"function",
