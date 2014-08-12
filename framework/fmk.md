@@ -23,7 +23,7 @@ A domain has many attributes:
 - **decorator**: the name of a jQuery plugin use for the domain rendreing
 - **formatter**: `{value: function(data, opts){//validate the data}, options: {isCool: true}}`
 
-## Domain: Example
+### Domain: Example
 ```:json
 {
  "DO_LABEL_30": {
@@ -39,7 +39,7 @@ A domain has many attributes:
 }
 ```
 
-## Domain: validation:  Object structure
+### Domain: validation:  Object structure
 The validation has to have the following structure: 
 ```:javascript
 {
@@ -49,7 +49,7 @@ The validation has to have the following structure:
 }
 ```
 
-## number
+### number
 The number mean the property has to be a number, it will go through a `isNaN` function after a cast into a int value with the + operator.
 This validation takes the following options
 
@@ -59,7 +59,7 @@ This validation takes the following options
 {"type":"number", "options": {"min": 1, "max": 30}}
 ```
 
-##string
+###string
 
 The string validation will check that the property is a string.
 It takes the following options:
@@ -75,7 +75,7 @@ Example of declaration:
 }
 ```
 
-## regex
+### regex
 
 This validation will takes the regex define into the **value** field and apply the following to test if the property value match the _Regex_: `regexValue.test(propertyValue)`.<br />
 Note that regex takes no options.
@@ -89,7 +89,7 @@ Example of declaration:
 ```
 
 
-## function
+### function
 
 ```:javascript
 //Define a function.
@@ -101,7 +101,7 @@ Example of declaration:
 }
 ```
 
-## Example
+### Example
 
 ```:json
 "DO_ENTIER": {
@@ -139,7 +139,7 @@ Example of declaration:
 
 
 ## Site description
-```:javascript
+```javascript
 //Function use to build the site description from the 
 var site = function (p) {
     return {
@@ -182,7 +182,7 @@ var site = function (p) {
 };
 ```
 
-```:javascript
+```javascript
 //Container for the module exports.
 var siteDescription = {};
 
@@ -220,7 +220,7 @@ var defaultParams = {
 ```
 
 
-```:javascript
+```javascript
 //Exports ther params for initialization.
 siteDescription.params = defaultParams;
 

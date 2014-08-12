@@ -33,7 +33,9 @@ It has other github repositories associated:
 - What does [brunch](http://brunch.io)
 
 ## [Framework](fmk)
-
+- [domains](fmk#domain-definition)
+- [site description](fmk#site-description)
+- [tools](fmk#tools)
 
 ## Use cases
 This section is still under construction
