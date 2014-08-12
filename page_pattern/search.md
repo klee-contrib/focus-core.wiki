@@ -1,4 +1,4 @@
 
 ## Search pages: KLéPierre
 
-![KP_Search](/images/pattern/Search.PNG)
+![KP_Search](./images/pattern/Search.PNG)

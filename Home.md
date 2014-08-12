@@ -10,24 +10,24 @@ It has other github repositories associated:
 - Installation detailed in the wiki: [here](https://github.com/dtklee/front-end-spa/wiki/Documentation-d'intallation)
 
 ## Architecture
-- [Evolution](/architecture/evolution.md)
+- [Evolution](./architecture/evolution.md)
 - Single Page application: [SPA](./architecture/spa)
 
 ## WEB API
-- [Controllers and routes](/server-side/controller.md)
-- [Services](/server-side/service.md)
+- [Controllers and routes](./server-side/controller.md)
+- [Services](./server-side/service.md)
 
 ## Page patterns
-- [Index](/page_pattern/index.md)
-- [Search](/page_pattern/search.md)
-- [List](/page_pattern/list.md)
-- [Detail](/page_pattern/detail.md)
-- [Composite](/page_pattern/composite.md)
-- [Extra](/page_pattern/extra.md)
+- [Index](./page_pattern/index.md)
+- [Search](./page_pattern/search.md)
+- [List](./page_pattern/list.md)
+- [Detail](./page_pattern/detail.md)
+- [Composite](./page_pattern/composite.md)
+- [Extra](./page_pattern/extra.md)
 
 ## First steps
-- [Application concepts](/first_steps/mvc.md)
-- Understand [application structure](/first_steps/app_structure.md)
+- [Application concepts](./first_steps/mvc.md)
+- Understand [application structure](./first_steps/app_structure.md)
 - How to write your [first page](https://github.com/dtklee/front-end-spa/wiki/first-page)
 - What does [brunch](http://brunch.io)
 

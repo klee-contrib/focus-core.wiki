@@ -1,11 +1,11 @@
 #
 
 ## Application structure
-![Application](/images/tuto/app.jpg)
+![Application](./images/tuto/app.jpg)
 
 ## Production structure (1/2)
 
-![The bundled files](/images/tuto/files-bundled.png)
+![The bundled files](./images/tuto/files-bundled.png)
 
 ## Production structure (2/2)
 
@@ -21,11 +21,11 @@ In order to be efficient on the browser, we have to seve:
 ## Dev structure
 
 In order to have a nice structure inside the project, a bundler is used. This bundler called [brunch](http://brunch.io) is built on the top of [Node.js](http://nodejs.org). The bundler role is to convert multiple files (whenever a file is modified) into a single one.
-![The bundled files](/images/brunch.png)
+![The bundled files](./images/brunch.png)
 
 ## Bundle process
 
-![The bundled process](/images/tuto/files-bundle-process.png)
+![The bundled process](./images/tuto/files-bundle-process.png)
 
 
 ## Client side organization
@@ -44,7 +44,7 @@ In order to have a nice structure inside the project, a bundler is used. This bu
 A additional level can be added in each directory if the application is complex and have many pages.
 
 ## Node.js (1/3)
-![Node.js](/images/tuto/node.png)
+![Node.js](./images/tuto/node.png)
 
 ## Node.js (2/3)
 
@@ -53,7 +53,7 @@ A additional level can be added in each directory if the application is complex 
 
 ## Node.js (3/3)
 
-![CommonJS](/images/tuto/node-exports.jpeg)
+![CommonJS](./images/tuto/node-exports.jpeg)
 
 
-[next](/first_steps)
+[next](./first_steps)

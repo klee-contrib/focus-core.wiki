@@ -52,4 +52,4 @@ In order to easily test web apis, you can use two tools:
 ### The [POSTMAN](http://www.getpostman.com/) chrome extension.
 ![POSTMAN Extension](../images/api/POSTMAN.png)
 
-[next](/server-side/service.md)
+[next](./server-side/service.md)

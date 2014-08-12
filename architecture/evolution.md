@@ -1,6 +1,6 @@
 ## Previous application model
 
-![Standard application](/images/ppt/FMK_HTML5/Slide07.png)
+![Standard application](./images/ppt/FMK_HTML5/Slide07.png)
 
 ## The server side have:
 
@@ -30,7 +30,7 @@ The application architecture is a model which has to evolve in order to be able 
 + JavaScript performance improvements
 + HTML5 APIs (Cache, JS, CSS3)
 
-![JS,HTML,CSS](/images/ppt/FMK_HTML5/Slide11.png)
+![JS,HTML,CSS](./images/ppt/FMK_HTML5/Slide11.png)
 
-[next](/architecture/spa.md)
+[next](./architecture/spa.md)
 

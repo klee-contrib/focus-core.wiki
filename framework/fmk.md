@@ -3,7 +3,7 @@
 
 ## Fmk.js
 
-![Practice](/images/tuto/fmk.jpg)
+![Practice](./images/tuto/fmk.jpg)
 
 ## Not only Backbone
 
@@ -246,7 +246,7 @@ module.exports = siteDescription;
 # Practice
 
 ## Improve the contact view and test it into a real case
-![Practice](/images/tuto/practice.jpeg)
+![Practice](./images/tuto/practice.jpeg)
 
 
 # Tools 
@@ -259,18 +259,18 @@ module.exports = siteDescription;
 - It is based on the same template language as in the application views.
 
 ## Page templae builder (2/2)
-![Template generator](/images/pattern/templateGenerator.png)
+![Template generator](./images/pattern/templateGenerator.png)
 
 
 ## Chrome Dev tools
 
 Chrome provide us a really great dev tools, you have to get use to them.
-![Chrome dev tools](/images/tuto/dev-tools.png)
+![Chrome dev tools](./images/tuto/dev-tools.png)
 
 ## Console
 You have to ge use to the fact that the console will be usefull.
-![Console](/images/tuto/console.png)
+![Console](./images/tuto/console.png)
 
 ## JSHINT
 Quality tools:
-![JSHINT](/images/tuto/jshint.png)
+![JSHINT](./images/tuto/jshint.png)

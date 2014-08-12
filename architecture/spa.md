@@ -5,11 +5,11 @@
 The application's paradigm has changed.
 As browser gets faster and faster, it was time to move to JavaScript Applications and Web API.
 <br />
-![SPA Schema](/images/ppt/FMK_HTML5/Slide12.png)
+![SPA Schema](./images/ppt/FMK_HTML5/Slide12.png)
 
 ##Schema
 
-![SPA Schema](/images/ppt/FMK_HTML5/Slide08.png)
+![SPA Schema](./images/ppt/FMK_HTML5/Slide08.png)
 
 ## The server side have:
 
@@ -32,7 +32,7 @@ As browser gets faster and faster, it was time to move to JavaScript Application
 - An application can also communicate directly with many other webservices such as : Google maps, adress improvement, ...
 
 ## Schema
-![SPA Schema](/images/ppt/FMK_HTML5/Slide09.png)
+![SPA Schema](./images/ppt/FMK_HTML5/Slide09.png)
 
 
 ## Consequences:
@@ -42,4 +42,4 @@ As browser gets faster and faster, it was time to move to JavaScript Application
 - Performance improvement with browser updates (1 time per two weeks for chrome)
 - Asynchronous loading
 - Server technology agnostic (only http)
-[next](/architecture/json.md)
+[next](./architecture/json.md)
