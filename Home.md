@@ -40,10 +40,6 @@ It has other github repositories associated:
 ## Use cases
 This section is still under construction
 
-
-## Domains
-- [Definition](https://github.com/dtklee/front-end-spa/wiki/Domains)
-
 ## Klee helpers
 We have built customs helpers in order to be able to use efficiently Backbone and add conventions on top of it.
 - Helpers documentation [here](https://github.com/dtklee/front-end-spa/wiki/Helpers-klee)
