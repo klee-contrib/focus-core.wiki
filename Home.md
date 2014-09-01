@@ -39,6 +39,7 @@ It has other github repositories associated:
 
 ## Use cases
 This section is still under construction
+- [Using Bootstrap components](Using-a-Bootstrap-components)
 
 ## Klee helpers
 We have built customs helpers in order to be able to use efficiently Backbone and add conventions on top of it.
