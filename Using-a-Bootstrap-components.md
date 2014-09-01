@@ -22,8 +22,31 @@ var template = require('./templates/viewTemplate')
 var View = Fmk.Views.ConsultEditView.extend({
   templateConsult: template,
   afterRender: afterRenderUsingABootstrapComponent(){
-     $('#popoverCustomButton', this.$el).popover({html: true,title: "hello", trigger: "click",content: "<a href='#'> Hello ...</a>"})
+     $('#popoverCustomButton', this.$el).popover({
+      html: true,
+      title: "hello", 
+      trigger: "click",
+      content: "<a href='#'> Hello ...</a>"
+     });
   } 
 });
 ```
 Then you sould have a popover display on the right of the button when you click on it.
+
+You can improve this code by using a template for the modal content. 
+```
+```javascript
+var template = require('./templates/viewTemplate');
+var popoverTemplate = require('./templates/popoverTemplate');
+var View = Fmk.Views.ConsultEditView.extend({
+  templateConsult: template,
+  afterRender: afterRenderUsingABootstrapComponent(){
+     $('#popoverCustomButton', this.$el).popover({
+      html: true,
+      title: "hello", 
+      trigger: "click",
+      content: popoverTemplate({name: this.model.get('name')})//Just an example here.
+     });
+  } 
+});
+```
