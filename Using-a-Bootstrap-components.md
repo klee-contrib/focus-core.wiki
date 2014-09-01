@@ -15,3 +15,15 @@ In order to use them you have to _respect_ two steps:
   Popover Custom
 </button>
 ```
+- Inside the view which have to display the component, you have to call the javascript function which initialize the component after the template rendering. So you can use the `afterRender`method of all the Framework Views.
+
+```javascript
+var template = require('./templates/viewTemplate')
+var View = Fmk.Views.ConsultEditView.extend({
+  templateConsult: template,
+  afterRender: afterRenderUsingABootstrapComponent(){
+     $('#popoverCustomButton', this.$el).popover({html: true,title: "hello", trigger: "click",content: "<a href='#'> Hello ...</a>"})
+  } 
+});
+```
+Then you sould have a popover display on the right of the button when you click on it.
