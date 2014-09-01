@@ -39,6 +39,7 @@ It has other github repositories associated:
 
 ## Use cases
 This section is still under construction
+- How to choose the [good view](choose-good-view)
 - [Using Bootstrap components](Using-a-Bootstrap-components)
 
 ## Klee helpers
