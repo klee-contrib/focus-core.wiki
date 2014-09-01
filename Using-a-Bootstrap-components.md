@@ -12,6 +12,6 @@ In order to use them you have to _respect_ two steps:
 - First declaring a container inside your view template.
 ```html
 <button type="button" class="btn btn-default" id="popoverCustomButton">
-        Popover Custom
-      </button>
+  Popover Custom
+</button>
 ```
