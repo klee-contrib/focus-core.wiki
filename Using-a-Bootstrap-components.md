@@ -18,10 +18,12 @@ In order to use them you have to _respect_ two steps:
 - Inside the view which have to display the component, you have to call the javascript function which initialize the component after the template rendering. So you can use the `afterRender`method of all the Framework Views.
 
 ```javascript
+var ConsultEditView = Fmk.Views.ConsultEditView;
 var template = require('./templates/viewTemplate')
-var View = Fmk.Views.ConsultEditView.extend({
+var View = ConsultEditView.extend({
   templateConsult: template,
   afterRender: afterRenderUsingABootstrapComponent(){
+     ConsultEditView.afterRender.prototype.call(this);
      $('#popoverCustomButton', this.$el).popover({
       html: true,
       title: "hello", 
@@ -35,11 +37,13 @@ Then you sould have a popover display on the right of the button when you click 
 
 You can improve this code by using a template for the modal content. 
 ```javascript
+var ConsultEditView = Fmk.Views.ConsultEditView;
 var template = require('./templates/viewTemplate');
 var popoverTemplate = require('./templates/popoverTemplate');
-var View = Fmk.Views.ConsultEditView.extend({
+var View = ConsultEditView.extend({
   templateConsult: template,
   afterRender: afterRenderUsingABootstrapComponent(){
+     ConsultEditView.afterRender.prototype.call(this);
      $('#popoverCustomButton', this.$el).popover({
       html: true,
       title: "hello", 
