@@ -9,7 +9,7 @@ There is a `ModalView` inside Focus Framework. Please see its documentation in o
 
 In order to use them you have to _respect_ two steps:
 
-- First declaring a container inside your view template.
+- First declaring a container inside your view template. As an example the case of a popover arround a button.
 ```html
 <button type="button" class="btn btn-default" id="popoverCustomButton">
   Popover Custom
