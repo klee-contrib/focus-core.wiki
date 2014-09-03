@@ -41,7 +41,7 @@ It has other github repositories associated:
 This section is still under construction
 - How to choose the [good view](choose-good-view)
 - [Using Bootstrap components](Using-a-Bootstrap-components)
--[Use confirmation messages](confirm)
+- [Use confirmation messages](confirm)
 
 ## Klee helpers
 We have built customs helpers in order to be able to use efficiently Backbone and add conventions on top of it.
