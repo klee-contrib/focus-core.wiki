@@ -13,6 +13,10 @@ Fmk.Helpers.messageHelper
 ```
 ### Initialization
 In order to use it, you must initialize the component in the application (only once).
+- First, create a container in the **html layout** of the application.
+```html
+<div id="modalConfirmContainer"></div>
+```
 The helper has an initialize method. `Fmk.Helpers.messageHelper.initialize()`.
 Example call: in the _application.js_
 ```javascript
