@@ -33,4 +33,5 @@ Example call: in the _application.js_
     })(this));
 ```
 
-### 
+### Customization of the confirm
+ 
