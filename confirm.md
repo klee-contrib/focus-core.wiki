@@ -18,6 +18,7 @@ In order to use it, you must initialize the component in the application (only o
 <div id="modalConfirmContainer"></div>
 ```
 -  Then, the helper has an initialize method. `Fmk.Helpers.messageHelper.initialize()`.
+<br />
 Example call: in the _application.js_
 ```javascript
  Application.prototype.initialize = function() {
