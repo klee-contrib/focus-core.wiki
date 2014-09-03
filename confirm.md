@@ -11,6 +11,8 @@ Fmk.Helpers.messageHelper
              function(err){console.error('error', err)}
 );
 ```
+As you see in the code, the return type is a promise, you just have register success and error handler in order to deal with the treatment.
+
 ### Initialization
 In order to use it, you must initialize the component in the application (only once).
 - First, create a container in the **html layout** of the application.
