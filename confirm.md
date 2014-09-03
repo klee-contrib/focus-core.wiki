@@ -1,5 +1,6 @@
 ## How to realize a confirmation popin
 
+### Simple use case
 In order to create a confirm popup, you have to use the `messageHelper` from the Framework.
  
 ```javascript
@@ -10,3 +11,21 @@ Fmk.Helpers.messageHelper
              function(err){console.error('error', err)}
 );
 ```
+### Initialization
+In order to use it, you must initialize the component in the application (only once).
+The helper has an initialize method. `Fmk.Helpers.messageHelper.initialize()`.
+Example call: in the _application.js_
+```javascript
+ Application.prototype.initialize = function() {
+    this.on("initialize:after", (function(_this) {
+      return function(options) {
+        Fmk.Helpers.messageHelper.initialize();
+        Backbone.history.start({
+          root: config.approot
+        });
+        return typeof Object.freeze === "function" ? Object.freeze(_this) : void 0;
+      };
+    })(this));
+```
+
+### 
