@@ -22,7 +22,7 @@ var ConsultEditView = Fmk.Views.ConsultEditView;
 var template = require('./templates/viewTemplate')
 var View = ConsultEditView.extend({
   templateConsult: template,
-  afterRender: afterRenderUsingABootstrapComponent(){
+  afterRender: function afterRenderUsingABootstrapComponent(){
      ConsultEditView.prototype.afterRender.call(this);
      $('#popoverCustomButton', this.$el).popover({
       html: true,
@@ -42,7 +42,7 @@ var template = require('./templates/viewTemplate');
 var popoverTemplate = require('./templates/popoverTemplate');
 var View = ConsultEditView.extend({
   templateConsult: template,
-  afterRender: afterRenderUsingABootstrapComponent(){
+  afterRender: function afterRenderUsingABootstrapComponent(){
      ConsultEditView.prototype.afterRender.call(this);
      $('#popoverCustomButton', this.$el).popover({
       html: true,
