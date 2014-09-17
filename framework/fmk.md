@@ -247,7 +247,7 @@ module.exports = siteDescription;
 ### Page template builder
 
 - In order to be able to build an application page. You might need sevral files. One View, One Model, One Collection, One Service, Two Templates. 
-- It can be pain to alwaws create the same file structure in order to build your application.
+- It can be painful to always create the same file structure in order to build your application.
 - That is why we build a tool in order to create "page" template
 - It is based on the same template language as in the application views.
 
