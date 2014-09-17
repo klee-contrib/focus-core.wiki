@@ -8,11 +8,11 @@ The main goal of _Backbone_ is to provide concepts an a really flexible skeleton
 The application objects try to match an MVC pattern with many concepts:
 
 - [Model](model)
-- [Collection](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/collection.md)
-- [View](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/view.md)
-- [Template](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/template.md)
-- [Service](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/service.md)
-- [Router](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/router.md)
+- [Collection](collection)
+- [View](view)
+- [Template](template)
+- [Service](service)
+- [Router](router)
 
 
 ## Application Structure
