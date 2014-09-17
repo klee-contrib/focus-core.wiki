@@ -1,11 +1,9 @@
-
 ## View.js
 
 A view has to inherit from a [Backbone.View](http://backbonejs.org/#View).
 It looks like this:
 ```javascript
 var ContactView = Backbone.View.extend({
-  url: "http://domain/api/contact",
   template: contactTemplate,
   events:{
     "click button[type='submit']": "save"
