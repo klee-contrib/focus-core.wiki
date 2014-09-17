@@ -17,7 +17,7 @@ The application objects try to match an MVC pattern with many concepts:
 
 ## Application Structure
 Choices have been made in order to have a structure for developing an application.
-All details [here](https://raw.githubusercontent.com/wiki/KleeGroup/focus/first_steps/app_structure.md)
+All details [here](app_structure)
 
 ## Klee specialized objects
 
