@@ -13,6 +13,7 @@
 - Install [bower](http://bower.io/) ```npm install -g bower```
 - Install [mocha](http://visionmedia.github.io/mocha/)
 - Install node dependencies `npm install`
+- Install bower dependencies `bower install`
 - Build the project with `brunch b` or `brunch w`.
 - Launch the server and build `brunch w --server`
 - Open the public/ dir to see the result.
