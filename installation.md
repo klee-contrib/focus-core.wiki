@@ -12,8 +12,8 @@
 - Install [brunch](http://brunch.io/)```npm install -g brunch```
 - Install [bower](http://bower.io/) ```npm install -g bower```
 - Install [mocha](http://visionmedia.github.io/mocha/)
-- Install node dependencies npm install
-- Build the project with brunch b or brunch w.
-- Launch the server and build brunch w --server
+- Install node dependencies `npm install`
+- Build the project with `brunch b` or `brunch w`.
+- Launch the server and build `brunch w --server`
 - Open the public/ dir to see the result.
-- Write your code in app/.
+- Write your code in `app/`.
