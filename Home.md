@@ -27,10 +27,10 @@ It has other github repositories associated:
 
 ## First steps
 - [Application concepts](mvc)
-- Understand [application structure](app_structure)
+- Understanding [application structure](app_structure)
 - [Application objects](first_steps)
 - How to write your [first page](first-page)
-- What does [brunch](http://brunch.io)
+- What [brunch](http://brunch.io) does
 
 ## [Framework](fmk)
 - [domains](fmk#domain-definition)
@@ -39,11 +39,11 @@ It has other github repositories associated:
 
 ## Use cases
 This section is still under construction
-- How to choose the [good view](choose-good-view)
+- How to choose the [right view](choose-good-view)
 - [Using Bootstrap components](Using-a-Bootstrap-components)
-- [Use confirmation messages](confirm)
+- [Using confirmation messages](confirm)
 
 ## Klee helpers
 We have built customs helpers in order to be able to use efficiently Backbone and add conventions on top of it.
-- Helpers documentation [here](https://github.com/dtklee/front-end-spa/wiki/Helpers-klee)
+- Helpers' documentation [here](https://github.com/dtklee/front-end-spa/wiki/Helpers-klee)
 - Helpers for handlebars template [here](https://github.com/dtklee/front-end-spa/wiki/View-helper)
