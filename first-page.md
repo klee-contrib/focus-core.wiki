@@ -1,4 +1,4 @@
-In order to write you first page, you have two options: use the page (generator)[https://github.com/KleeGroup/focus-generator] or write a page on your own.
+In order to write you first page, you have two options: use the page [generator](https://github.com/KleeGroup/focus-generator) or write a page on your own.
 This tutorial will follow the rules describe [here](rules)
 The use case is what follows: **I want to display/edit a contact page in my application**.
 
