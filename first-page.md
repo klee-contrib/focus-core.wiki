@@ -22,14 +22,11 @@ module.exports = Router.extend({
    * @type {Object}
    */
   routes: {
-    'contact': 'contactRecherche',
     'contact/:contactId': 'contactDetail',
-    'contact/:contactId/message': 'contactMessages',
-    'contact/:contactId/message/:messageId': 'contactMessage'
   },
   /**
    * Route dealing with the contact detail.
-   * @return {[type]} [description]
+   * @return {undefined}
    */
   contactDetail: function contactDetailRoute(contactId) {
       throw new NotImplementedException("contactDetailRoute");
