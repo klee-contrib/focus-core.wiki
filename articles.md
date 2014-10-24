@@ -1,0 +1,1 @@
+- [Promises](http://www.html5rocks.com/fr/tutorials/es6/promises/)
