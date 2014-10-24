@@ -47,3 +47,7 @@ This section is still under construction
 We have built customs helpers in order to be able to use efficiently Backbone and add conventions on top of it.
 - Helpers' documentation [here](https://github.com/dtklee/front-end-spa/wiki/Helpers-klee)
 - Helpers for handlebars template [here](https://github.com/dtklee/front-end-spa/wiki/View-helper)
+
+## Litterature
+- [Books](books)
+- [Articles](articles)
