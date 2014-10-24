@@ -1,4 +1,3 @@
-
 # Convention de nommage pour les URL, vues, models, routeurs
 
 Nous prenons comme convention le fait que l'on soit dans un module applicatif nommé **module**. Le nom de la page dans la spécification fonctionnelle est **nomDeLaPage**.
@@ -168,6 +167,7 @@ ex:
 
 ## Nommage des services
 Dans le dossier `services`, chaque service est nommé de la manière suivante: `{fonction}Service.`
+**Le service** doit avoir le même nom côté **navigateur** et côté **serveur**.
 
 ```
 ex: 
