@@ -9,6 +9,9 @@ It has other github repositories associated:
 ## Installation
 - Installation detailed in the wiki: [here](installation)
 
+## Rules
+In order to work with the Framework, it is better to use developement rules described [here](rules)
+
 ## [Architecture](architecture)
 - [Evolution](evolution)
 - Single Page application: [SPA](spa)
