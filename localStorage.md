@@ -24,5 +24,15 @@ localforage.setItem("key", {firstName: "Pierre", lastName: "Besson"});
 //Get an object
 localforage.getItem("key");
 ```
-However , these operations are asynchronous, so the function call to `getItem` or `setItem` will return a `Promise`. In order to get the result from the action you are doing you have to execute the Promise with a `promise.then(function success(data){console.log(data);}, function failure(err){console.error(err);})`.
-**In the focus framework, all your services which are doing a localstorage access, will be able to return directly the `Promise`**
+However , these operations are asynchronous, so the function call to `getItem` or `setItem` will return a `Promise`. In order to get the result from the action you are doing you have to execute the Promise with a
+```
+//get the promise
+var promise = localforage.getItem("key"); //or the setItem
+//Execute the promise
+promise.then(
+  function success(data){console.log(data);}, 
+  function failure(err){console.error(err);}
+);
+```
+
+**In the focus framework, all your services which are doing a localstorage access, will be able to return directly the `Promise` from localforage.**. Because in focus, all [services](services) must return promises. You shouldn't have to worry with the then to execute the promise.
