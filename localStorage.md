@@ -1,5 +1,5 @@
 ## LocalStorage
-
+Here is a [detail article](https://developer.mozilla.org/fr/docs/DOM/Storage) of mozilla on it.
 ### Vanilla JS (standard js)
 
 ```javascript
