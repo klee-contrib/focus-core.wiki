@@ -9,3 +9,13 @@ localstorage.getItem("key") // return
 
 JSON.parse(localstorage.getItem("key")); //Return {firstName: "Pierre", lastName: "Besson"}
 ```
+
+### localforage
+
+In order to be more efficient with local storage and also provide a way to use other storage which will be available in HTML5 such as indexedDB we will use a library provided by Mozilla which is [localforage](https://github.com/mozilla/localForage).
+
+The syntax is almost the same as for the local storage but each operation is asynchronous. 
+Save an object.
+```javascript
+localforage.setItem("key", {firstName: "Pierre", lastName: "Besson"}); //Save the object in the local storage
+```
