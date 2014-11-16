@@ -14,11 +14,15 @@ All these operation are synchronous, this means the localStorage.
 Here is a [detail article](https://developer.mozilla.org/fr/docs/DOM/Storage) of mozilla on it.
 
 ## localforage
-
+** This is how we will proceed in projects.**
 In order to be more efficient with local storage and also provide a way to use other storage which will be available in HTML5 such as indexedDB we will use a library provided by Mozilla which is [localforage](https://github.com/mozilla/localForage).
 
 The syntax is almost the same as for the local storage but each operation is asynchronous. 
-### Save an object.
 ```javascript
-localforage.setItem("key", {firstName: "Pierre", lastName: "Besson"}); //Save the object in the local storage
+//Save the object in the local storage
+localforage.setItem("key", {firstName: "Pierre", lastName: "Besson"}); 
+//Get an object
+localforage.getItem("key");
 ```
+However , these operations are asynchronous, so the function call to `getItem` or `setItem` will return a `Promise`. In order to get the result from the action you are doing you have to execute the Promise with a `promise.then(function success(data){console.log(data);}, function failure(err){console.error(err);})`.
+**In the focus framework, all your services which are doing a localstorage access, will be able to return directly the `Promise`**
