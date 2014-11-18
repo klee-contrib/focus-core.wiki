@@ -1,5 +1,5 @@
 # Installation
-## Getting started
+## Desktop configuration
 - Install [Google Chrome](https://www.google.com/intl/fr/chrome/browser/) and the [Postman](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm) extension.
 - Install [Git Bash](http://git-scm.com/downloads)
 - Install [Sublime Text](http://www.sublimetext.com/2), and install [Package Control](https://sublime.wbond.net/installation#st2), and then the following list of plugins:
@@ -12,6 +12,9 @@ In order to install a plugin, you have to do `ctrl+shift+p` then type `install p
 - Install [brunch](http://brunch.io/)```npm install -g brunch```
 - Install [bower](http://bower.io/) ```npm install -g bower```
 - Install [mocha](http://visionmedia.github.io/mocha/)```npm install -g mocha```
+## Application configuration
+- Get your application from the source control
+- go into the `app/` directory of the **SPA** project
 - Install node dependencies `npm install --no-optional`
 - Install bower dependencies `bower install --no-optional`
 - Build the project with `brunch b` or `brunch w`.
