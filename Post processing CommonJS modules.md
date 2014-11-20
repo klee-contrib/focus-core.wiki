@@ -1,5 +1,3 @@
-# Post processing CommonJS modules in the SPA
-
 ## Motivation
 
 In order to add cross-cutting concerns behaviours to an application components, we need to access the CommonJS modules list once they are defined.
@@ -80,5 +78,5 @@ Module config/initializer/logger_initializer
 ...
 ```
 
-Once we have access to the modules list, we can require them to change their behaviour.
+Once we have access to the modules list, we can [require them to change their behaviour](https://github.com/KleeGroup/focus/wiki/Cross-cutting-concerns-implementation-with-AOP).
 
