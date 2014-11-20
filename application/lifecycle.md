@@ -10,7 +10,7 @@
 * The **model** `contactDetail` is created
 * It is instanciated with a `ctcId` value as `new ContactDetail({ctcId: id})`
 
-3.The router creates the the model
+3.The router creates the the view
 * The **view** is created and associated with the model
 * `new ContactDetailView({model: contactDetail})`
 
