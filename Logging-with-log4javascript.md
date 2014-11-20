@@ -24,7 +24,7 @@ module.exports = log4javascript.getLogger("Spa.Application");
 ```
 ### Configuration
 
-The main index.js script sets up the configuration of the loggers.
+The main ```index.js``` script sets up the configuration of the loggers.
 
 ```javascript
 /* Chargement des singletons de logger */
