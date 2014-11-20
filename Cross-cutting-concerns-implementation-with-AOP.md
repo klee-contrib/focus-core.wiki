@@ -61,10 +61,8 @@ This is the aspects modules of the SPA :
 ```javascript
     /* Logger */
     var logView = require('../loggers/Spa.View');
-    var logModel = require('../loggers/Spa.Model')
-    var logApplication = require('../loggers/Spa.Application');
 
-    // Add the mixin capability (may already done)
+    /* Add the mixin capability (may already done) */
     Backbone.Advice.addMixin(Backbone.View);
 
     /* Log advice factory. */
@@ -90,11 +88,10 @@ This is the aspects modules of the SPA :
         this.around('render', createLogAdvice(options, 'render'));
     };
 
-    /* Model aspect */
-    var modelAspect = function (options) {
-        this.around('fetch', createLogAdvice(options, 'fetch'));
-        this.around('save', createLogAdvice(options, 'save'));
-    };
+    /* Define whether a module is a view. */
+    function isViewModule(moduleName) {
+        /* The implementation depends of the module hierarchy and name convention in the SPA. */
+    }
 
     var aspects = {
 
@@ -104,39 +101,18 @@ This is the aspects modules of the SPA :
          */
         weave: function (moduleList) {
 
-            /* Log defined modules. */
-            logApplication.info("Defined modules : " + moduleList.length);
-            _.each(moduleList, function (moduleName) {
-                logApplication.debug("Module " + moduleName);
-            });
-
             /* View weaving */
-            var regView = /^views\/.+View$/;
             _.each(moduleList, function (moduleName) {
-                if (regView.test(moduleName)) {
+                if (isViewModule(moduleName)) {
+
                     /* Load module. */
                     var moduleContent = require('../' + moduleName);
+
                     /* Weave module*/
                     moduleContent.mixin([
                         viewAspect
                     ], {
                         log: logView,
-                        moduleName: moduleName
-                    });
-                }
-            });
-
-            /* Model weaving */
-            var regModel = /^models\/$/;
-            _.each(moduleList, function (moduleName) {
-                if (regModel.test(moduleName)) {
-                    /* Load module. */
-                    var moduleContent = require('../' + moduleName);
-                    /* Weave module*/
-                    moduleContent.mixin([
-                        modelAspect
-                    ], {
-                        log: logModel,
                         moduleName: moduleName
                     });
                 }
@@ -147,9 +123,11 @@ This is the aspects modules of the SPA :
     module.exports = aspects;
 ```
 
-The module list is parse using regex on their name to finds the views and the models.
+Using a isViewModule, we determine for a given module name if its a view.
 
 We use an ```around``` advice to mesure the execution time of a method, and then log the name of the method and the execution time.
+
+The advice is used on the initialize and render method of the view modules.
 
 Chrome console on a message search list :
 ```
@@ -161,3 +139,5 @@ Chrome console on a message search list :
 08:14:35:566 Spa.Application DEBUG render views/message/messageRecherche/messageCriteria 5
 08:14:35:578 Spa.Application DEBUG render views/message/messageRecherche/messageResults 4
 ```
+
+in a few lines of code, we manage to inject generic logging behaviour from the outside of the modules.
