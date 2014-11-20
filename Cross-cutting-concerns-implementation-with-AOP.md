@@ -1,4 +1,4 @@
-# Cross-cutting concerns implementation with AOP
+# Cross-cutting concerns with AOP
 
 ## Motivation
 
@@ -6,15 +6,15 @@
 
 ### Introduction
 
-AOP stands for [Aspect Oriented Programmation](http://en.wikipedia.org/wiki/Aspect-oriented_programming). It's a strategy of changing code behaviour in a post-processing step of the code (like compilation or post-compilation for a compiled language).
+AOP stands for [Aspect Oriented Programmation](http://en.wikipedia.org/wiki/Aspect-oriented_programming). It's a strategy of changing code behaviour in a post-processing step of the code build (like compilation or post-compilation for a compiled language).
 
 The injected behaviour (for instance logging) is called an 'advice'. 
-The injected point (where in the mode the behaviour is added) is called a 'pointcut'. 
+The injected point (where in the code the behaviour is injected) is called a 'pointcut'. 
 The action of injecting the advice at a pointcut is called 'weaving'.
 
 ### AOP in Javascript
 
-In compiled languages, weaving requires specific tools and time-consuming processes.
+In compiled languages, weaving requires specific tools and time-consuming processes in the code build.
 
 On the contrary, Javascript is a dynamically typed language which natively allows code change at runtime.
 
@@ -24,11 +24,18 @@ AOP can be done manually in Javascript, but libraries exists to help us :
 * [AOP.js](http://mulli.nu/2010/05/07/aop-js.html)
 * [You Are 'Da Chef](https://github.com/raganwald/YouAreDaChef)
 
+We will use Backbone.Advice in the following example, which is dedicated to Backbone AOP.
+
 ## Implementation with Backbone.Advice
+
+In this example, we will :
+* Obtain the modules list
+* Select the view modules
+* Add logging around ```initialize``` and ```render``` methods of Backbone.View.
 
 ### Obtaining the modules list
 
-See this wiki page to understand how to obtains the CommonJS modules list of our SPA.
+See this [wiki page](../Post-processing-modules) to understand how to obtains the CommonJS modules list of our SPA.
 
 In the init method of our SPA, we give the modules list to a specific aspects module which will handle the weaving.
 
@@ -123,11 +130,11 @@ This is the aspects modules of the SPA :
     module.exports = aspects;
 ```
 
-Using a isViewModule, we determine for a given module name if its a view.
+Using a ```isViewModule``` method, we determine for a given module name if its a view.
 
-We use an ```around``` advice to mesure the execution time of a method, and then log the name of the method and the execution time.
+We use an ```around``` advice, which acts like a decorator pattern, to mesure the execution time of a method, and then log the name of the method and the execution time.
 
-The advice is used on the initialize and render method of the view modules.
+The advice is used on the ```initialize``` and ```render``` method of the view modules.
 
 Chrome console on a message search list :
 ```
@@ -140,4 +147,6 @@ Chrome console on a message search list :
 08:14:35:578 Spa.Application DEBUG render views/message/messageRecherche/messageResults 4
 ```
 
-in a few lines of code, we manage to inject generic logging behaviour from the outside of the modules.
+## Conclusion
+
+In a few lines of code, we manage to inject generic logging behaviour from the outside of the modules.
