@@ -12,7 +12,10 @@ They all have a similar signature. `Exception(message, context)`
 ```javascript
 function saveObject(jsonObject){
   if(!_.isObject(jsonObject)){
-     throw new ArgumentInvalidException("jsonObject should be an object", jsonObject);
+     throw new ArgumentInvalidException(
+                 "jsonObject should be an object",
+                 jsonObject
+               );
   }
 }
 ```
