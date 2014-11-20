@@ -37,6 +37,8 @@ See this [wiki page](https://github.com/KleeGroup/focus/wiki/Post-processing-mod
 
 In the init method of our SPA, we give the modules list to a specific aspects module which will handle the weaving.
 
+The weaving needs to be executed before the ```application.initialize()``` call.
+
 ```javascript
     var aspects = require('./aspects');
 
@@ -148,3 +150,4 @@ Chrome console on a message search list :
 ## Conclusion
 
 In a few lines of code, we manage to inject generic logging behaviour from the outside of the modules.
+AOP can be used also for models, services, etc.
