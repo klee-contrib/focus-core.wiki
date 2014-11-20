@@ -10,6 +10,7 @@ All exeptions are available in th object : `Fmk.Helpers.Exceptions` or `Focus.He
 They all have a similar signature. `Exception(message, context)`
 
 ```javascript
+var ArgumentInvalidException =  Fmk.Helpers.Exceptions.ArgumentInvalidException;
 function saveObject(jsonObject){
   if(!_.isObject(jsonObject)){
      throw new ArgumentInvalidException(
@@ -26,3 +27,6 @@ All types has  a function associated:
 - [isNumber](http://underscorejs.org/#isNumber)
 - [isString](http://underscorejs.org/#isString)
 - ...
+
+Candidates for all these type checking are the services. Each parameter of a service should be tested.
+
