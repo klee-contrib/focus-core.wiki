@@ -35,7 +35,7 @@ In this example, we will :
 
 ### Obtaining the modules list
 
-See this [wiki page](../Post-processing-modules) to understand how to obtains the CommonJS modules list of our SPA.
+See this [wiki page](https://github.com/KleeGroup/focus/wiki/Post-processing-modules) to understand how to obtains the CommonJS modules list of our SPA.
 
 In the init method of our SPA, we give the modules list to a specific aspects module which will handle the weaving.
 
@@ -63,7 +63,7 @@ In the init method of our SPA, we give the modules list to a specific aspects mo
 
 ### Weaving
 
-This is the aspects modules of the SPA :
+This is the ```aspects``` modules of the SPA :
 
 ```javascript
     /* Logger */
