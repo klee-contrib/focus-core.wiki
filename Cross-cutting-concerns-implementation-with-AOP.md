@@ -1,5 +1,3 @@
-# Cross-cutting concerns with AOP
-
 ## Motivation
 
 ## AOP
