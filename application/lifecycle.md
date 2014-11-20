@@ -5,8 +5,14 @@
 * The handler `contactDetailRoute` is matched
 
 
-2.The router creates the the model and the view
+2.The router creates the the model
 
-* The **model** `contactDetail` is created and instanciated with a `ctcId` value as `new ContactDetail({ctcId: id})`
-* The **view** is created and associated with the model`new ContactDetailView({model: contactDetail})`
+* The **model** `contactDetail` is created
+* It is instanciated with a `ctcId` value as `new ContactDetail({ctcId: id})`
+
+3.The router creates the the model
+* The **view** is created and associated with the model
+* `new ContactDetailView({model: contactDetail})`
+
+4.The view is injected into one of the application layout
 * The **view** is rendered into an application layout
