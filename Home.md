@@ -54,6 +54,10 @@ We have built customs helpers in order to be able to use efficiently Backbone an
 ## JS basis
 - [js](js-basis)
 
+## Cross-cutting concerns
+- [Post processing CommonsJS modules](Post-processing-CommonJS-modules)
+- [Cross cutting concerns implementation with AOP](Cross-cutting-concerns-implementation-with-AOP)
+
 ## Litterature
 - [Books](books)
 - [Articles](articles)
