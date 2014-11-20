@@ -55,7 +55,7 @@ We have built customs helpers in order to be able to use efficiently Backbone an
 - [js](js-basis)
 
 ## Cross-cutting concerns
-- [loggign with log4javascript](Logging-with-log4javascript)
+- [logging with log4javascript](Logging-with-log4javascript)
 - [Post processing CommonsJS modules](Post-processing-CommonJS-modules)
 - [Cross cutting concerns implementation with AOP](Cross-cutting-concerns-implementation-with-AOP)
 
