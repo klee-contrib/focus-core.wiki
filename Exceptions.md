@@ -2,10 +2,10 @@
 
 All exeptions are available in th object : `Fmk.Helpers.Exceptions` or `Focus.Helpers.Exceptions`
 See [file]()
-- **ArgumentNullException ** => To use when a propery is null and shouldn't be 
-- **ArgumentInvalidException ** =>  To use when a propery is not null but has the wrong value or the wrong type.
-- **NotImplementedException ** =>  To use when a function is not implemented
-- **DependencyException ** => To use when a dependency is missing
+- ** ArgumentNullException ** => To use when a propery is null and shouldn't be 
+- ** ArgumentInvalidException ** =>  To use when a propery is not null but has the wrong value or the wrong type.
+- ** NotImplementedException ** =>  To use when a function is not implemented
+- ** DependencyException ** => To use when a dependency is missing
 
 They all have a similar signature. `Exception(message, context)`
 
