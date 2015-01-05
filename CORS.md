@@ -1,5 +1,5 @@
-Cross origin policy can be use in order to perform AJAX request on other origin.
-Here is a doc on what is an origin : 
+Cross origin policy can be use in order to perform AJAX request on other origin. It is well explained in this article on [Mozilla developer Network - CORS](https://developer.mozilla.org/fr/docs/HTTP/Access_control_CORS)
+Here is a doc on what is an origin : [MDN - Origin](https://developer.mozilla.org/fr/docs/Web/JavaScript/Same_origin_policy_for_JavaScript)
 
 ## Server headers
 - The server needs to send a header to perform the request:
