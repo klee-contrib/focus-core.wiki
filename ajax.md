@@ -1,0 +1,5 @@
+```javascript
+$.ajaxSetup({
+ cache: false 
+});
+```
