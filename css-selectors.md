@@ -2,8 +2,8 @@ Within IE 9 there is a problem with selectors.
 There is a limit of the total css selectors you can use.
 Referring the following from Microsoft:
 
--[Stylesheet Limits in Internet Explorer](http://blogs.msdn.com/b/ieinternals/archive/2011/05/14/10164546.aspx)
--[KB - A webpage that uses CSS styles does not render correctly in Internet Explorer](http://support.microsoft.com/kb/262161)
+- [Stylesheet Limits in Internet Explorer](http://blogs.msdn.com/b/ieinternals/archive/2011/05/14/10164546.aspx)
+- [KB - A webpage that uses CSS styles does not render correctly in Internet Explorer](http://support.microsoft.com/kb/262161)
 
 
 Stylesheet Limits in Internet Explorer
