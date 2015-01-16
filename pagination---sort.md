@@ -2,6 +2,15 @@
 
 Just use a `list-view` or a `result-view`.
 
+## Template
+In your list, the columns should have a column sorted in order to do so, you have to use the helper `sortColumn`.
+```html
+<thead>
+  {{sortColumn "property" translationKey="translation.property"}}
+  {{sortColumn "property2" translationKey="translation.property2"}}
+</thead>
+
+```
 ## Service
 In order to call the pagination service.
 
