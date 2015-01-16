@@ -1,3 +1,20 @@
+## Service
+In order to call 
+
+```javascript
+var promisify = Focus.Helpers.promisifyHelper;
+var loadEntityListByCriteria = function(criteria, pageInfos){
+   if (!_.isObject(userCriteria)) {
+    throw new ArgumentInvalidException('criteria should be an object');
+  }
+  if (!_.isObject(pagesInfos)) {
+    throw new ArgumentInvalidException('pageInfos should be an object');
+  }
+  var URL_ENTITY_SEARCH = require('../URL').URL_ENTITY_SEARCH;
+  return promisify.collection(URL_ENTITY_SEARCH).search({criteria: criteria, pageInfos: pageInfos});
+}
+```
+
 ## Collection
 
 How to handle default sort on a list and the default name on the list.
