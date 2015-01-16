@@ -1,5 +1,9 @@
+## View
+
+Just use a `list-view` or a `result-view`.
+
 ## Service
-In order to call 
+In order to call the pagination service.
 
 ```javascript
 var promisify = Focus.Helpers.promisifyHelper;
@@ -11,7 +15,8 @@ var loadEntityListByCriteria = function(criteria, pageInfos){
     throw new ArgumentInvalidException('pageInfos should be an object');
   }
   var URL_ENTITY_SEARCH = require('../URL').URL_ENTITY_SEARCH;
-  return promisify.collection(URL_ENTITY_SEARCH).search({criteria: criteria, pageInfos: pageInfos});
+  return promisify.collection(URL_ENTITY_SEARCH)
+                  .search({criteria: criteria, pageInfos: pageInfos});
 }
 ```
 
