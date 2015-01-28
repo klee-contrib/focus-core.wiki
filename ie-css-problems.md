@@ -1,3 +1,9 @@
+## File size
+
+The file size is limitated to **288** kb.[Article](http://joshua.perina.com/africa/gambia/fajara/post/internet-explorer-css-file-size-limit)
+
+## Number of selectors
+
 Within IE 9 there is a problem with selectors.
 There is a limit of the total css selectors you can use.
 Referring the following from Microsoft:
