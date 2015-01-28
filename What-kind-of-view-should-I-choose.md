@@ -1,0 +1,1 @@
+http://kleegroup.github.io/focus-docs/jekyll/update/2014/11/12/what-kind-of-view.html
