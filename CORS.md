@@ -8,4 +8,4 @@ Here is a doc on what is an origin : [MDN - Origin](https://developer.mozilla.or
 
 ## 8< IE <10
 
-In IE they use XDomainRequest, which does not send cookies as XmlHttpRequest does.
+In IE they use XDomainRequest, which does not send cookies as XmlHttpRequest does. [MSDN](http://blogs.msdn.com/b/ieinternals/archive/2010/05/13/xdomainrequest-restrictions-limitations-and-workarounds.aspx)
