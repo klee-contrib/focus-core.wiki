@@ -42,3 +42,26 @@ Errors:
   }
 }
 ```
+## Composite errors
+
+Source: 
+```javascript
+{
+   contact": {
+    name: "Pierre",
+    age: 27
+  }
+}
+```
+Errors: 
+
+```javascript
+{
+  globalErrors: ["Potential errors"],
+  objectFieldErrors: {
+    "contact":{
+      name: 'The name is not valid.'
+    }
+  }
+}
+```
