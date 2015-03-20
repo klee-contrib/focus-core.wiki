@@ -1,0 +1,81 @@
+## Documentation du code javascript
+le format de la doc est standard et similaire à ce que l'on peut voir dans les autres langages : 
+```javascript
+    /**
+     * Description de la maFonction
+     * @param {string} param - description du paramètre
+     */
+    maFonction : function maFonction(param){
+      ...
+    }
+```
+
+pour une surcharge utiliser le @inheritdoc :
+```javascript
+    /** @inheritdoc */
+    initialize: function initialize(options){
+        
+    }
+```
+
+tous les paramètre disponibles sont documenté [ici](http://usejsdoc.org/)
+
+## bonnes pratiques javascript
+guide bonne pratique javascript : [ici](https://github.com/airbnb/javascript)
+
+## bonnes pratiques focus
+### la sémantique
+la sémantique de votre code permet une meilleure maintenanbilité. le nom des variables et des fonction, les conditions dans un if permettent avec une bonne sémantique une meilleur compréhension de la logique produite
+
+exemple :
+```javascript
+
+//mauvais
+if( previousData.searchContext!== undefined && previousData.searchContext.scope === newData.searchContext.scope
+        && previousData.searchContext.query === newData.searchContext.query
+        && previousData.facet === newData.facet){
+...
+}
+
+//bon
+var isSameSearchContext = false;
+if(previousData.searchContext) {
+    var isSameScope = previousData.searchContext.scope === newData.searchContext.scope;
+    var isSameQuery = previousData.searchContext.query === newData.searchContext.query;
+    isSameSearchContext =  isSameScope && isSameQuery;
+}
+var isSameFacetContext = false;
+if(previousData.facet){
+    isSameFacetContext = isEqual(previousData.facet,newData.facet);
+}
+
+if(isSameSearchContext && isSameFacetContext){
+ ...
+}
+```
+les variables ne coûtent rien et permettent de comprendre le code facilement
+
+###  les vues
+
+#### général
+- Respecter toujours le même ordre de déclaration de fonction qui suit le cycle de vie de la vue :
+**propriétés**
+**initialize**
+**events**
+**handlers**
+**template data**
+**render**
+
+- ne pas surcharger de méthode inutilement
+- toutes les vues possèdent un mode DEBUG :
+```javascript
+customOptions{
+  DEBUG: true
+}
+```
+elle affichera alors son contenu dans la console
+
+- ne pas commiter de console.log (le debugger permet de faire mieux !)
+
+#### gestion du rendu
+- une vue ne doit pas être affichée tant que ses données ne sont pas prêtes à être affichées.
