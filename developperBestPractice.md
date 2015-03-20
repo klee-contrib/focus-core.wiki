@@ -9,7 +9,6 @@ le format de la doc est standard et similaire à ce que l'on peut voir dans les 
       ...
     }
 ```
-
 pour une surcharge utiliser le @inheritdoc :
 ```javascript
     /** @inheritdoc */
@@ -17,9 +16,7 @@ pour une surcharge utiliser le @inheritdoc :
         
     }
 ```
-
 tous les paramètre disponibles sont documenté [ici](http://usejsdoc.org/)
-
 ## bonnes pratiques javascript
 guide bonne pratique javascript : [ici](https://github.com/airbnb/javascript)
 
@@ -54,10 +51,8 @@ if(isSameSearchContext && isSameFacetContext){
 }
 ```
 les variables ne coûtent rien et permettent de comprendre le code facilement
-
-###  les vues
-
-#### général
+###  Les vues
+#### Général
 - Respecter toujours le même ordre de déclaration de fonction qui suit le cycle de vie de la vue :
 1. **propriétés**
 2. **initialize**
@@ -73,10 +68,8 @@ customOptions{
 }
 ```
 elle affichera alors son contenu dans la console
-
 - ne pas commiter de console.log (le debugger permet de faire mieux !)
-
-#### gestion du rendu
+#### Gestion du rendu
 - une vue ne doit pas être affichée tant que ses données ne sont pas prêtes à être affichées.
 - la fonction isReady :
 ```javascript
