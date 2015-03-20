@@ -78,3 +78,6 @@ isReady: function isReadyConsultEditView() {
 },
 ```
 permet d'afficher la vue uniquement quand elle est prête.
+
+#### Complexité du code 
+- une fonction doit faire 20 lignes au maximum avec une complexité cyclomatique inférieur à 10
