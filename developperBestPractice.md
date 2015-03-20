@@ -59,12 +59,12 @@ les variables ne coûtent rien et permettent de comprendre le code facilement
 
 #### général
 - Respecter toujours le même ordre de déclaration de fonction qui suit le cycle de vie de la vue :
-**propriétés**
-**initialize**
-**events**
-**handlers**
-**template data**
-**render**
+1. **propriétés**
+2. **initialize**
+3. **events**
+4. **handlers**
+5. **template data**
+6. **render**
 
 - ne pas surcharger de méthode inutilement
 - toutes les vues possèdent un mode DEBUG :
