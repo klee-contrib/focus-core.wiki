@@ -65,7 +65,6 @@ les variables ne coûtent rien et permettent de comprendre le code facilement
 4. **handlers**
 5. **template data**
 6. **render**
-
 - ne pas surcharger de méthode inutilement
 - toutes les vues possèdent un mode DEBUG :
 ```javascript
