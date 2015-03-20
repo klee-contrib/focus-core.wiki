@@ -79,3 +79,10 @@ elle affichera alors son contenu dans la console
 
 #### gestion du rendu
 - une vue ne doit pas être affichée tant que ses données ne sont pas prêtes à être affichées.
+- la fonction isReady :
+```javascript
+isReady: function isReadyConsultEditView() {
+  return [votreCondition] && [parentView].prototype.isReady.call(this) === true;
+},
+```
+permet d'afficher la vue uniquement quand elle est prête.
