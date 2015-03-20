@@ -67,7 +67,7 @@ customOptions{
 }
 ```
 elle affichera alors son contenu dans la console
-- ne pas commiter de console.log (le debugger permet de faire mieux !)
+- ne pas commiter de console.log (le debugger permet de faire mieux !)<br/>
 #### Gestion du rendu
 - une vue ne doit pas être affichée tant que ses données ne sont pas prêtes à être affichées.
 - la fonction isReady :
