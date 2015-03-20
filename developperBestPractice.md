@@ -17,10 +17,9 @@ pour une surcharge utiliser le @inheritdoc :
     }
 ```
 tous les paramètre disponibles sont documenté [ici](http://usejsdoc.org/)
-## bonnes pratiques javascript
+## Bonnes pratiques javascript
 guide bonne pratique javascript : [ici](https://github.com/airbnb/javascript)
-
-## bonnes pratiques focus
+## Bonnes pratiques focus
 ### la sémantique
 la sémantique de votre code permet une meilleure maintenanbilité. le nom des variables et des fonction, les conditions dans un if permettent avec une bonne sémantique une meilleur compréhension de la logique produite
 
@@ -53,13 +52,13 @@ if(isSameSearchContext && isSameFacetContext){
 les variables ne coûtent rien et permettent de comprendre le code facilement
 ###  Les vues
 #### Général
-- Respecter toujours le même ordre de déclaration de fonction qui suit le cycle de vie de la vue :
-1. **propriétés**
-2. **initialize**
-3. **events**
-4. **handlers**
-5. **template data**
-6. **render**
+- Respecter toujours le même ordre de déclaration de fonction qui suit le cycle de vie de la vue :<br/>
+**propriétés**<br/>
+**initialize**<br/>
+**events**<br/>
+**handlers**<br/>
+**template data**<br/>
+**render**
 - ne pas surcharger de méthode inutilement
 - toutes les vues possèdent un mode DEBUG :
 ```javascript
