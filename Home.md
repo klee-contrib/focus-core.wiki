@@ -12,6 +12,8 @@ It has other github repositories associated:
 ## Rules
 In order to work with the Framework, it is better to use developement rules described [here](rules)
 
+developper best practice [here](developperBestPractice)
+
 ## [Architecture](architecture)
 - [Evolution](evolution)
 - Single Page application: [SPA](spa)
