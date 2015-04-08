@@ -28,8 +28,13 @@ Controller = Focus View <br/>
 
 - Une couche de service est également disponible afin d'héberger les logiques de travail sur les objets et les appels aux web services
 
+- les responsabilités : <br/>
+
+la vue : initialisation des données, gestion des évènements, affichages graphiques, appel des services
+le service : manipulation des datas, appel du serveur
+
 ### la sémantique
-la sémantique de votre code permet une meilleure maintenanbilité. le nom des variables et des fonction, les conditions dans un if permettent avec une bonne sémantique une meilleur compréhension de la logique produite
+- la sémantique de votre code permet une meilleure maintenanbilité. le nom des variables et des fonction, les conditions dans un if permettent avec une bonne sémantique une meilleur compréhension de la logique produite
 
 exemple :
 ```javascript
@@ -57,7 +62,9 @@ if(isSameSearchContext && isSameFacetContext){
  ...
 }
 ```
-les variables ne coûtent rien et permettent de comprendre le code facilement
+- les variables ne coûtent rien et permettent de comprendre le code facilement
+
+- ne pas faire du javascript inline : map(_.filter(fonction())) => se créer les helpers correspondants
 ###  Les vues
 #### Général
 - Respecter toujours le même ordre de déclaration de fonction qui suit le cycle de vie de la vue :<br/>
