@@ -30,7 +30,7 @@ Controller = Focus View <br/>
 
 - les responsabilités : <br/>
 
-la vue : initialisation des données, gestion des évènements, affichages graphiques, appel des services
+la vue : initialisation des données, gestion des évènements, affichages graphiques, appel des services <br/>
 le service : manipulation des datas, appel du serveur
 
 ### la sémantique
