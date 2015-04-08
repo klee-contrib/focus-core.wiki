@@ -21,12 +21,13 @@ tous les paramètre disponibles sont documenté [ici](http://usejsdoc.org/)
 guide bonne pratique javascript : [ici](https://github.com/airbnb/javascript)
 ## Bonnes pratiques focus
 ### architecture MVC
-- Focus implémente le modèle MVC
-Model = Model
-View = template Handlebars
-Controller = Focus View
+- Focus implémente le modèle MVC <br/>
+Model = Focus Model <br/>
+View = template Handlebars <br/>
+Controller = Focus View <br/>
 
 - Une couche de service est également disponible afin d'héberger les logiques de travail sur les objets et les appels aux web services
+
 ### la sémantique
 la sémantique de votre code permet une meilleure maintenanbilité. le nom des variables et des fonction, les conditions dans un if permettent avec une bonne sémantique une meilleur compréhension de la logique produite
 
