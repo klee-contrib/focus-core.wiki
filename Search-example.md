@@ -27,7 +27,7 @@ Response :
             'People': 136
         }
     },
-    totalRecords: 611 // 475+136
+    total-count: 611 // 475+136
 }
 ```
 
