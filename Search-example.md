@@ -10,7 +10,7 @@ Request :
         scope: 'ALL'
     },
     facets: [],
-    group: ''
+    group: 'FCT_SCOPE'
 }
 ```
 
@@ -29,7 +29,9 @@ Response :
             label: 'People'
         }
     },
-    facets: {},
+    facets: {
+    
+    },
     totalRecords: 611 // 475+136
 }
 ```
