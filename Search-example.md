@@ -18,19 +18,14 @@ Response :
 ``` javascript
 {
     groups: {
-        'MOVIE': {
-            list: [ ...movies... ]
-            totalRecords: 475,
-            label: 'Movies'
-        },
-        'PEOPLE': {
-            list: [ ...people... ]
-            totalRecords: 136,
-            label: 'People'
-        }
+        'Movies': [ ...movies... ],
+        'People': [ ...people... ]
     },
     facets: {
-    
+        FCT_SCOPE : {
+            'Movies' : 475,
+            'People': 136
+        }
     },
     totalRecords: 611 // 475+136
 }
@@ -54,7 +49,7 @@ Response :
 ``` javascript
 {
     list: [ ...people... ],
-    totalRecords: 475,
+    total-count: 475,
     facets: {
         'FCT_PEOPLE_TITLE': {
             'f': 200,
@@ -87,23 +82,11 @@ Response :
 ``` javascript
 {
     groups: {
-        'FK_PEOPLE_COMPOSER': {
-            list: [ ...composers... ]
-            totalRecords: 46,
-            label: 'composer'
-        },
-        'FK_PEOPLE_ACTOR': {
-            list: [ ...actors... ]
-            totalRecords: 355,
-            label: 'composer'
-        },
-        'FK_PEOPLE_PRODUCER': {
-            list: [ ...producers... ]
-            totalRecords: 74,
-            label: 'composer'
-        },
+        'composer': [ ...composers... ],
+        'actor': [ ...actors... ],
+        'producer': [ ...producers... ]
     },
-    totalRecords: 475,
+    total-count: 475,
     facets: {
         'FCT_PEOPLE_TITLE': {
             'f': 200,
