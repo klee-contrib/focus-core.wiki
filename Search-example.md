@@ -27,7 +27,7 @@ Response :
             'People': 136
         }
     },
-    total-count: 611 // 475+136
+    totalCount: 611 // 475+136
 }
 ```
 
@@ -49,7 +49,6 @@ Response :
 ``` javascript
 {
     list: [ ...people... ],
-    total-count: 475,
     facets: {
         'FCT_PEOPLE_TITLE': {
             'f': 200,
@@ -60,7 +59,8 @@ Response :
             'actor': 355,
             'producer': 74
         }
-    }
+    },
+    totalCount: 475   
 }
 ```
 
@@ -86,7 +86,6 @@ Response :
         'actor': [ ...actors... ],
         'producer': [ ...producers... ]
     },
-    total-count: 475,
     facets: {
         'FCT_PEOPLE_TITLE': {
             'f': 200,
@@ -98,5 +97,6 @@ Response :
             'producer': 74
         }
     }
+    totalCount: 475
 }
 ```
