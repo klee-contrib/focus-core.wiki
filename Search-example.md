@@ -9,7 +9,7 @@ Request :
         query: 'test',
         scope: 'ALL'
     },
-    facets: [],
+    facets: {},
     group: 'FCT_SCOPE'
 }
 ```
@@ -40,7 +40,7 @@ Request :
         query: 'test',
         scope: 'PEOPLE'
     },
-    facets: [],
+    facets: {},
     group: ''
 }
 ```
@@ -73,7 +73,7 @@ Request :
         query: 'test',
         scope: 'PEOPLE'
     },
-    facets: [],
+    facets: {},
     group: 'FCT_PEOPLE_PROFESSION'
 }
 ```
@@ -98,5 +98,21 @@ Response :
         }
     }
     totalCount: 475
+}
+```
+
+## Faceted search
+
+Request :
+``` javascript
+{
+    criteria: {
+        query: 'test',
+        scope: 'PEOPLE'
+    },
+    facets: {
+        'FCT_PEOPLE_GENDER': 'female'
+    },
+    group: ''
 }
 ```
