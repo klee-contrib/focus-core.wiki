@@ -3,8 +3,12 @@
 Source: 
 ```javascript
 {
-  name: "Pierre",
-  age: 27
+  referentiel.user.name: "Pierre",
+  referentiel.user.age: 27,
+  referentiel.user.historicalList: {
+    creates:[{"uuid_1": {"referentiel.historical.date": "2014-01-01"; "referentiel.historical.value":"24"}}, ...]
+    updates:[{"uuid_2": {"referentiel.historical.date": "2013-01-01"; "referentiel.historical.value":"22"}}, ...]
+ }
 }
 ```
 Errors: 
@@ -12,56 +16,8 @@ Errors:
 ```javascript
 {
   globalErrors: ["Potential errors"],
-  fieldErrors: {
-    name: 'The name is not valid.'
-  }
+  "referentiel.user.name": 'The name is not valid.'
+  "referentiel.user.historicalList":[{"uuid_1": {"referentiel.historical.value": "Invalid value"}}]
 }
 ```
 
-## List errors
-
-Source: 
-```javascript
-{
-  creates:{
-   "268c7d5c-b739-4d12-aa9e-8e8df238d606": {
-    name: "Pierre",
-    age: 27
-  }
-}
-```
-Errors: 
-
-```javascript
-{
-  globalErrors: ["Potential errors"],
-  objectFieldErrors: {
-    "268c7d5c-b739-4d12-aa9e-8e8df238d606":{
-      name: 'The name is not valid.'
-    }
-  }
-}
-```
-## Composite errors
-
-Source: 
-```javascript
-{
-   contact": {
-    name: "Pierre",
-    age: 27
-  }
-}
-```
-Errors: 
-
-```javascript
-{
-  globalErrors: ["Potential errors"],
-  objectFieldErrors: {
-    "contact":{
-      name: 'The name is not valid.'
-    }
-  }
-}
-```
