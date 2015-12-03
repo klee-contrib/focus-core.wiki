@@ -15,3 +15,18 @@ In IE they use `XDomainRequest`, which does not send cookies as `XmlHttpRequest`
 In order to include cookies as part of the request, you need to set the `XMLHttpRequest` ’s `withCredentials` property to true.
 
 The server must also enable credentials by setting the `Access-Control-Allow-Credentials` response header to `true` and the `Access-Control-Allow-Origin` to the request host url.
+
+## Express middlewars 
+
+```javascript
+//CORS middleware
+const allowCrossDomain = (req, res, next) => {
+    res.header('Access-Control-Allow-Origin', '*');
+    res.header('Access-Control-Allow-Headers', 'X-Requested-With,Content-Type');
+    res.header('Access-Control-Allow-Methods', 'POST,PUT,GET,OPTIONS,DELETE');
+    res.header('Content-Type', 'application/json');
+    next();
+}
+app.use(allowCrossDomain);
+
+```
