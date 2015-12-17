@@ -119,3 +119,14 @@ Request :
     group: ''
 }
 ```
+
+## URL parameters
+
+Those parameters are transmitted using query parameters :
+  * `sortFieldName` 
+    * sort field name
+  * `sortDesc`
+    * `true` for descending order
+    * `false` for ascending order
+  * `skip`
+    * number of items to skip (used for pagination)
