@@ -110,9 +110,12 @@ Request :
         query: 'test',
         scope: 'PEOPLE'
     },
-    facets: {
-        'FCT_PEOPLE_GENDER': 'female'
-    },
+    facets: [
+        { 
+            key: 'FCT_PEOPLE_GENDER',
+            value: 'female'
+        }
+    ],
     group: ''
 }
 ```
