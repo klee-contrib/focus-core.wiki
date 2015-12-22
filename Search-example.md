@@ -130,3 +130,20 @@ Those parameters are transmitted using query parameters :
     * `false` for ascending order
   * `skip`
     * number of items to skip (used for pagination)
+
+## Service
+
+The service expected by the `AdvancedSearch` component must have this structure :
+
+```javascript
+const service = {
+    scoped(config) {
+        /* config.urlData : URL parameters */
+        /* config.data : message body */
+    },
+    unscoped(config) {
+        /* config.urlData : URL parameters */
+        /* config.data : message body */
+    }
+}
+```
