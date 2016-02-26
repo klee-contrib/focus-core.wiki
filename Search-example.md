@@ -86,8 +86,7 @@ Request with facets and without grouping :
 ```
 
 Request with facets and grouping :
-``` json
-{
+```json
 {
   "criteria": "star wars",
   "facets": { "FCT_MOVIE_TYPE": "Long-métrage" },
