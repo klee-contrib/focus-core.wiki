@@ -96,7 +96,7 @@ Request with facets and grouping :
 ```
 
 Response without groups :
-``` json
+```json
 {
   "list": [
     {
@@ -174,7 +174,7 @@ Response without groups :
 ```
 
 Response with groups:
-```
+```json
 {
   "groups": [
     {
