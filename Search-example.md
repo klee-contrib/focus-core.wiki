@@ -93,25 +93,6 @@ Request with facets and grouping :
   "facets": { "FCT_MOVIE_TYPE": "Long-métrage" },
   "group": "FCT_MOVIE_TITLE"
 }
-
-```
-Response :
-``` javascript
-{
-    list: [ ...people... ],
-    facets: {
-        'FCT_PEOPLE_TITLE': {
-            'f': 200,
-            'm': 275
-        },
-        'FCT_PEOPLE_PROFESSION': {
-            'composer': 46,
-            'actor': 355,
-            'producer': 74
-        }
-    },
-    totalCount: 475   
-}
 ```
 
 Response without groups :
