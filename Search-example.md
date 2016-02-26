@@ -12,14 +12,14 @@ The scope is not passed in time variable in the body of the request. It is now s
 * **URL** : POST /common/search
 
 Request :
-``` javascript
+``` json
 {
   "criteria": "string"
 }
 ```
 
 Response :
-``` javascript
+``` json
 {
   "groups": [
     {
@@ -70,7 +70,7 @@ Response :
 * **URL** : POST /movie/search
 
 Request without facets and grouping :
-``` javascript
+``` json
 {
   "criteria": "star wars",
   "facets": {}
@@ -78,7 +78,7 @@ Request without facets and grouping :
 ```
 
 Request with facets and without grouping :
-``` javascript
+``` json
 {
   "criteria": "star wars",
   "facets": { "FCT_MOVIE_TYPE": "Long-métrage" }
@@ -86,7 +86,7 @@ Request with facets and without grouping :
 ```
 
 Request with facets and grouping :
-``` javascript
+``` json
 {
 {
   "criteria": "star wars",
@@ -96,7 +96,7 @@ Request with facets and grouping :
 ```
 
 Response without groups :
-``` javascript
+``` json
 {
   "list": [
     {
@@ -297,7 +297,7 @@ const service = {
 
 It should soon be expected this structure:
 
-```
+```javascript
 import fetch from 'focus-core/network/fetch';
 
 import commonUrl from '../config/server/common';
