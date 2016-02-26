@@ -114,20 +114,6 @@ Response :
 }
 ```
 
-## Scoped search with grouping
-
-Request :
-``` javascript
-{
-    criteria: {
-        query: 'test',
-        scope: 'PEOPLE'
-    },
-    facets: {},
-    group: 'FCT_PEOPLE_PROFESSION'
-}
-```
-
 Response without groups :
 ``` javascript
 {
