@@ -294,3 +294,26 @@ const service = {
     }
 }
 ```
+
+It should soon be expected this structure:
+
+```
+import fetch from 'focus-core/network/fetch';
+
+import commonUrl from '../config/server/common';
+import moviesUrl from '../config/server/movies';
+import personsUrl from '../config/server/persons';
+
+export default {
+    search(config, scope) { 
+        switch (scope) {
+            case 'movie':
+                return fetch(moviesUrl.search(config));
+            case 'person':
+                return fetch(personsUrl.search(config));
+            default:
+                return fetch(commonUrl.search(config));
+        }
+    }
+}
+```
