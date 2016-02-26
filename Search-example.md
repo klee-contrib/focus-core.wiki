@@ -2,61 +2,99 @@
 
 The scope is not passed in time variable in the body of the request. It is now specified through the url of the request. For example :
 
-+ ------ + ---------------------------------------------------------- +
-| ALL    + POST /common/search                        
-+ ------ + ---------------------------------------------------------- +
-| MOVIE  + POST /movie/search                        
-+ ------ + ---------------------------------------------------------- +
-| PERSON + POST /person/search                        
-+ ------ + ---------------------------------------------------------- +
+ * **ALL** : POST /common/search
+ * **MOVIE** : POST /movie/search
+ * **PERSON** : POST /person/search
 
 ## Unscoped search
 
-Unscope search ("ALL" scope) should call a
+* **SCOPE** : ALL
+* **URL** : POST /common/search
 
 Request :
 ``` javascript
 {
-    criteria: {
-        query: 'test',
-        scope: 'ALL'
-    },
-    facets: {},
-    group: 'FCT_SCOPE'
+  "criteria": "string"
 }
 ```
 
 Response :
 ``` javascript
 {
-    groups: {
-        'Movies': [ ...movies... ],
-        'People': [ ...people... ]
-    },
-    facets: {
-        FCT_SCOPE : {
-            'Movies' : 475,
-            'People': 136
+  "groups": [
+    {
+      "Persons": [
+        {
+          "code": 105159,
+          "fullname": "Kristen Bell",
+          "sex": "F"
+        },
+        {
+          "code": 1305,
+          "fullname": "Christopher Lee",  
+          "sex": "M",
         }
+      ]
     },
-    totalCount: 611 // 475+136
+    {
+      "Movies": [
+        {
+          "code": 136230,
+          "title": "Star Wars: The Clone Wars",
+          "titleSortOnly": "Star Wars: The Clone Wars",
+          "movieType": "Long-métrage",
+          "productionYear": 2008
+        }
+      ]
+    }
+  ],
+  "facets": [
+    {
+      "FCT_SCOPE": [
+        {
+          "Persons": 2
+        },
+        {
+          "Movies": 1
+        }
+      ]
+    }
+  ],
+  "totalCount": 3
 }
 ```
 
 ## Scoped search
 
-Request :
+* **SCOPE** : MOVIE
+* **URL** : POST /movie/search
+
+Request without facets and grouping :
 ``` javascript
 {
-    criteria: {
-        query: 'test',
-        scope: 'PEOPLE'
-    },
-    facets: {},
-    group: ''
+  "criteria": "star wars",
+  "facets": {}
 }
 ```
 
+Request with facets and without grouping :
+``` javascript
+{
+  "criteria": "star wars",
+  "facets": { "FCT_MOVIE_TYPE": "Long-métrage" }
+}
+```
+
+Request with facets and grouping :
+``` javascript
+{
+{
+  "criteria": "star wars",
+  "facets": { "FCT_MOVIE_TYPE": "Long-métrage" },
+  "group": "FCT_MOVIE_TITLE"
+}
+
+```
 Response :
 ``` javascript
 {
@@ -90,45 +128,175 @@ Request :
 }
 ```
 
-Response :
+Response without groups :
 ``` javascript
 {
-    groups: {
-        'composer': [ ...composers... ],
-        'actor': [ ...actors... ],
-        'producer': [ ...producers... ]
-    },
-    facets: {
-        'FCT_PEOPLE_TITLE': {
-            'f': 200,
-            'm': 275
-        },
-        'FCT_PEOPLE_PROFESSION': {
-            'composer': 46,
-            'actor': 355,
-            'producer': 74
-        }
+  "list": [
+    {
+      "code": 136230,
+      "title": "Star Wars: The Clone Wars",
+      "titleSortOnly": "Star Wars: The Clone Wars",
+      "movieType": "Long-métrage",
+      "productionYear": 2008
     }
-    totalCount: 475
+  ],
+  "facets": [
+    {
+      "FCT_MOVIE_TYPE": [
+        {
+          "Long-métrage": 1
+        }
+      ]
+    },
+    {
+      "FCT_MOVIE_TITLE": [
+        {
+          "#": 0
+        },
+        {
+          "a-f": 0
+        },
+        {
+          "g-m": 0
+        },
+        {
+          "n-s": 1
+        },
+        {
+          "t-z": 0
+        }
+      ]
+    },
+    {
+      "FCT_MOVIE_YEAR": [
+        {
+          "< années 30": 0
+        },
+        {
+          "années 30": 0
+        },
+        {
+          "années 40": 0
+        },
+        {
+          "années 50": 0
+        },
+        {
+          "années 60": 0
+        },
+        {
+          "années 70": 0
+        },
+        {
+          "années 80": 0
+        },
+        {
+          "années 90": 0
+        },
+        {
+          "années 2000": 1
+        },
+        {
+          "> années 2010": 0
+        }
+      ]
+    }
+  ],
+  "totalCount": 1
 }
 ```
 
-## Faceted search
-
-Request :
-``` javascript
+Response with groups:
+```
 {
-    criteria: {
-        query: 'test',
-        scope: 'PEOPLE'
+  "groups": [
+    {
+      "#": []
     },
-    facets: [
-        { 
-            key: 'FCT_PEOPLE_GENDER',
-            value: 'female'
+    {
+      "a-f": []
+    },
+    {
+      "g-m": []
+    },
+    {
+      "n-s": [
+        {
+          "code": 136230,
+          "title": "Star Wars: The Clone Wars",
+          "titleSortOnly": "Star Wars: The Clone Wars",
+          "movieType": "Long-métrage",
+          "productionYear": 2008
         }
-    ],
-    group: ''
+      ]
+    },
+    {
+      "t-z": []
+    }
+  ],
+  "facets": [
+    {
+      "FCT_MOVIE_TYPE": [
+        {
+          "Long-métrage": 1
+        }
+      ]
+    },
+    {
+      "FCT_MOVIE_TITLE": [
+        {
+          "#": 0
+        },
+        {
+          "a-f": 0
+        },
+        {
+          "g-m": 0
+        },
+        {
+          "n-s": 1
+        },
+        {
+          "t-z": 0
+        }
+      ]
+    },
+    {
+      "FCT_MOVIE_YEAR": [
+        {
+          "< années 30": 0
+        },
+        {
+          "années 30": 0
+        },
+        {
+          "années 40": 0
+        },
+        {
+          "années 50": 0
+        },
+        {
+          "années 60": 0
+        },
+        {
+          "années 70": 0
+        },
+        {
+          "années 80": 0
+        },
+        {
+          "années 90": 0
+        },
+        {
+          "années 2000": 1
+        },
+        {
+          "> années 2010": 0
+        }
+      ]
+    }
+  ],
+  "totalCount": 1
 }
 ```
 
