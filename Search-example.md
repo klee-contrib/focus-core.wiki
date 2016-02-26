@@ -1,6 +1,18 @@
 # Example of a search action between the client and the API
 
+The scope is not passed in time variable in the body of the request. It is now specified through the url of the request. For example :
+
++ ------ + ---------------------------------------------------------- +
+| ALL    + POST /common/search                        
++ ------ + ---------------------------------------------------------- +
+| MOVIE  + POST /movie/search                        
++ ------ + ---------------------------------------------------------- +
+| PERSON + POST /person/search                        
++ ------ + ---------------------------------------------------------- +
+
 ## Unscoped search
+
+Unscope search ("ALL" scope) should call a
 
 Request :
 ``` javascript
